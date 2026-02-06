@@ -1,0 +1,32 @@
+{
+  "app_name": "ResourceLightTypingTutor",
+  "db_path": "data/typing_tutor.db",
+  "log_dir": "logs",
+  "diagnostics": false,
+
+  "ui": {
+    "font_family": "Consolas",
+    "font_size": 12
+  },
+
+  "typing": {
+    "wpm_word_len": 5,
+    "target_update_hz": 8,
+    "min_session_chars": 80
+  },
+
+  "adaptive": {
+    "weak_char_count": 8,
+    "drill_repeat": 18,
+    "mix_drill_ratio": 0.35,
+    "max_prompt_chars": 420
+  },
+
+  "progression": {
+  "enabled": true,
+  "advance_streak": 3,
+  "min_accuracy": 95.0,
+  "min_wpm": 0.0
+}
+
+}

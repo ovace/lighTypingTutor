@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typing-tutor"
+version = "0.1.0"
+description = "Resource-light adaptive typing tutor (Tkinter + SQLite, stdlib-only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Ovace" }
+]
+keywords = ["typing", "tutor", "tkinter", "sqlite", "practice", "heatmap"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: End Users/Desktop",
+  "Environment :: Win32 (MS Windows)",
+  "Environment :: X11 Applications",
+  "Environment :: MacOS X",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Education",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+typing-tutor = "caller:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ui*", "utils*", "tests*"]
+
+[tool.setuptools.package-data]
+# Include config as package data if you distribute it
+"config" = ["*.json"]

@@ -1,0 +1,18 @@
+# ============================================================
+# Resource-Light Adaptive Typing Tutor
+# ============================================================
+# This project intentionally uses ONLY the Python standard
+# library (Tkinter, SQLite, unittest, logging, etc.).
+#
+# No third-party runtime dependencies are required.
+#
+# Python version requirement is documented here for tooling,
+# CI systems, and environment managers.
+# ============================================================
+
+python>=3.11
+
+# Optional (development / analysis only)
+# matplotlib>=3.8      # charts
+# pandas>=2.0          # exports
+# pytest>=8.0          # alt test runner
